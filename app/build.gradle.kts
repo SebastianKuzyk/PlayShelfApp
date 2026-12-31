@@ -7,7 +7,7 @@ plugins {
     id("com.google.devtools.ksp")
 }
 
-// Pole zostaje, żeby stary local.properties się budował. Katalog idzie ze Steam i go nie czyta.
+// playshelf
 val localProperties = Properties().apply {
     val file = rootProject.file("local.properties")
     if (file.exists()) {
